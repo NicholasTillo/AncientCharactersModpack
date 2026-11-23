@@ -1,6 +1,6 @@
 package basicmod.powers;
 
-import basicmod.cards.special.ChantCard;
+import basicmod.cards.apostle.special.ChantCard;
 import com.megacrit.cardcrawl.actions.common.GainBlockAction;
 import com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction;
 import com.megacrit.cardcrawl.actions.common.ReducePowerAction;

@@ -5,6 +5,8 @@ import basemod.BaseMod;
 import basemod.interfaces.*;
 import basicmod.cards.BaseCard;
 import basicmod.character.CharFar;
+import basicmod.character.TheGladiator;
+import basicmod.character.TheHoarder;
 import basicmod.potions.BasePotion;
 import basicmod.relics.BaseRelic;
 import basicmod.util.GeneralUtils;
@@ -59,11 +61,16 @@ public class BasicMod implements
     public static void initialize() {
         new BasicMod();
         CharFar.Meta.registerColor();
+        TheGladiator.Meta.registerColor();
+        TheHoarder.Meta.registerColor();
     }
 
     @Override
     public void receiveEditCharacters() {
         CharFar.Meta.registerCharacter();
+        TheGladiator.Meta.registerCharacter();
+        TheHoarder.Meta.registerCharacter();
+
     }
 
     @Override

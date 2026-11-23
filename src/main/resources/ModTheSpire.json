@@ -1,7 +1,7 @@
 {
   "modid": "${modID}",
   "name": "${project.name}",
-  "author_list": ["${author}"],
+  "author_list": ["SuspiciousChestStudios", "Nicholas Tillo", "Raksha Rehal", "Thijs Nusselder"],
   "description": "!(project.description)",
   "version": "${project.version}",
   "sts_version": "${SlayTheSpire.version}",

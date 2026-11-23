@@ -1,6 +1,6 @@
 package basicmod.relics;
 
-import basicmod.cards.special.ChantTier;
+import basicmod.cards.apostle.special.ChantTier;
 import basicmod.character.CharFar;
 import com.megacrit.cardcrawl.cards.AbstractCard;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;

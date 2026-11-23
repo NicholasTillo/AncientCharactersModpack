@@ -1,6 +1,6 @@
 package basicmod.actions;
 
-import basicmod.cards.special.ChantTier;
+import basicmod.cards.apostle.special.ChantTier;
 import basicmod.powers.MegaphonePower;import com.evacipated.cardcrawl.mod.stslib.actions.common.SelectCardsAction;
 import com.megacrit.cardcrawl.actions.AbstractGameAction;
 import com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction;

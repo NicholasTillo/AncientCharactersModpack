@@ -416,6 +416,50 @@
   "${modID}:DebuffWaxWeaknessCard": {
     "NAME": "Wax Weakness",
     "DESCRIPTION": "Apply X ${modID}:Wax_Weakness."
+  },
+  "${modID}:GladiatorStrike": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "${modID}:GladiatorDefend": {
+    "NAME": "Defend",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "${modID}:EquipWarpick": {
+    "NAME": "Equip Warpick",
+    "DESCRIPTION": "Equip the Warpick. NL Deal !D! damage. NL Apply 1 Vulnerable."
+  },
+  "${modID}:EquipShieldAndMace": {
+    "NAME": "Equip Shield and Mace",
+    "DESCRIPTION": "Equip the Shield and Mace. NL Gain 4 Block. NL Deal !D! damage."
+  },
+  "${modID}:QuickSwing": {
+    "NAME": "Quick Swing",
+    "DESCRIPTION": "Swing your weapon. NL Gain !B! Block."
+  },
+  "${modID}:DoubleSwing": {
+    "NAME": "Double Swing",
+    "DESCRIPTION": "Swing your weapon at a random enemy !M! times."
+  },
+  "${modID}:TipTap": {
+    "NAME": "Tip Tap",
+    "DESCRIPTION": "Swing your weapon twice at half damage."
+  },
+  "${modID}:QuickStep": {
+    "NAME": "Quick Step",
+    "DESCRIPTION": "Drop your weapon. NL Gain !B! Block."
+  },
+  "${modID}:ThrowWeapon": {
+    "NAME": "Throw Weapon",
+    "DESCRIPTION": "Deal !D! damage. NL Drop your weapon."
+  },
+  "${modID}:RallyingCry": {
+    "NAME": "Rallying Cry",
+    "DESCRIPTION": "Apply !M! Weak to ALL enemies. NL Draw 1 card."
+  },
+  "${modID}:Prep": {
+    "NAME": "Prep",
+    "DESCRIPTION": "Your next Attack deals double damage."
   }
 }
 

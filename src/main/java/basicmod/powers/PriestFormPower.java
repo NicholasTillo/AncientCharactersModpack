@@ -1,7 +1,7 @@
 package basicmod.powers;
 
 import basicmod.actions.ChantRewardAction;
-import basicmod.cards.special.ChantTier;
+import basicmod.cards.apostle.special.ChantTier;
 import com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction;
 import com.megacrit.cardcrawl.cards.AbstractCard;
 import com.megacrit.cardcrawl.core.AbstractCreature;

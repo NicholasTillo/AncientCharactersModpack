@@ -1,7 +1,7 @@
 package basicmod.powers;
 
 import basemod.BaseMod;
-import basicmod.cards.common.Wisps;
+import basicmod.cards.apostle.common.Wisps;
 import basicmod.relics.ProjectorWisp;
 import com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction;
 import com.evacipated.cardcrawl.mod.stslib.patches.bothInterfaces.OnReceivePowerPatch;
