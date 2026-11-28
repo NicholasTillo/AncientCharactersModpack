@@ -142,7 +142,8 @@
       "weapon strike",
       "weapon_strike",
       "weapon strikes",
-      "weapon_strikes"
+      "weapon_strikes",
+      "weapon_strike+"
     ],
     "DESCRIPTION": "Strike with your equipped weapon."
   },

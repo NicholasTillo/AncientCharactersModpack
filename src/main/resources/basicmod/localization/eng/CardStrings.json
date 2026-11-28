@@ -419,7 +419,8 @@
   },
   "${modID}:GladiatorStrike": {
     "NAME": "Strike",
-    "DESCRIPTION": "${modID}:Weapon_Strike."
+    "DESCRIPTION": "${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "${modID}:Weapon_Strike+."
   },
   "${modID}:GladiatorDefend": {
     "NAME": "Defend",
@@ -427,19 +428,23 @@
   },
   "${modID}:EquipWarpick": {
     "NAME": "Equip Warpick",
-    "DESCRIPTION": "Equip the Warpick. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Warpick. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Warpick. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:QuickSwing": {
     "NAME": "Quick Swing",
-    "DESCRIPTION": "${modID}:Weapon_Strike. NL Gain !B! Block."
+    "DESCRIPTION": "${modID}:Weapon_Strike. NL Gain !B! Block.",
+    "UPGRADE_DESCRIPTION": "${modID}:Weapon_Strike+. NL Gain !B! Block."
   },
   "${modID}:DoubleSwing": {
     "NAME": "Double Swing",
-    "DESCRIPTION": "${modID}:Weapon_Strike a random enemy !M! times."
+    "DESCRIPTION": "${modID}:Weapon_Strike a random enemy !M! times.",
+    "UPGRADE_DESCRIPTION": "${modID}:Weapon_Strike+ a random enemy !M! times."
   },
   "${modID}:TipTap": {
     "NAME": "Tip Tap",
-    "DESCRIPTION": "${modID}:Weapon_Strike twice for half damage."
+    "DESCRIPTION": "${modID}:Weapon_Strike twice for half damage.",
+    "UPGRADE_DESCRIPTION": "${modID}:Weapon_Strike+ twice for half damage."
   },
   "${modID}:QuickStep": {
     "NAME": "Quick Step",
@@ -782,23 +787,28 @@
   },
   "${modID}:EquipClubAndShield": {
     "NAME": "Equip Club & Shield",
-    "DESCRIPTION": "Equip the Club & Shield. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Club & Shield. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Club & Shield. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:EquipSword": {
     "NAME": "Equip Sword",
-    "DESCRIPTION": "Equip the Sword. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Sword. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Sword. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:EquipCleaver": {
     "NAME": "Equip Cleaver",
-    "DESCRIPTION": "Equip the Cleaver. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Cleaver. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Cleaver. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:EquipBroadsword": {
     "NAME": "Equip Broadsword",
-    "DESCRIPTION": "Equip the Broadsword. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Broadsword. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Broadsword. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:EquipShiv": {
     "NAME": "Equip Shiv",
-    "DESCRIPTION": "Equip the Shiv. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Shiv. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Shiv. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:PrepareForBattle": {
     "NAME": "Prepare For Battle",
@@ -848,31 +858,38 @@
   },
   "${modID}:MeteorHammer": {
     "NAME": "Meteor Hammer",
-    "DESCRIPTION": "Equip the Meteor Hammer. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Meteor Hammer. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Meteor Hammer. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:GlassCannon": {
     "NAME": "Glass Cannon",
-    "DESCRIPTION": "${modID}:Weapon_Strike. NL If this kills, equip the Glass Cannon. Otherwise, ${modID}:Drop your weapon. NL Exhaust."
+    "DESCRIPTION": "${modID}:Weapon_Strike. NL If this kills, equip the Glass Cannon. Otherwise, ${modID}:Drop your weapon. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "${modID}:Weapon_Strike+. NL If this kills, equip the Glass Cannon. Otherwise, ${modID}:Drop your weapon. NL Exhaust."
   },
   "${modID}:Bolas": {
     "NAME": "Bolas",
-    "DESCRIPTION": "Equip the Bolas. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Bolas. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Bolas. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:TrainingGloves": {
     "NAME": "Training Gloves",
-    "DESCRIPTION": "Equip the Training Gloves. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Training Gloves. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Training Gloves. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:HookClaws": {
     "NAME": "Hook Claws",
-    "DESCRIPTION": "Equip the Hook Claws. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Hook Claws. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Hook Claws. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:Warhammer": {
     "NAME": "Warhammer",
-    "DESCRIPTION": "Equip the Warhammer. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Warhammer. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Warhammer. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:Chains": {
     "NAME": "Chains",
-    "DESCRIPTION": "Equip the Chains. NL ${modID}:Weapon_Strike."
+    "DESCRIPTION": "Equip the Chains. NL ${modID}:Weapon_Strike.",
+    "UPGRADE_DESCRIPTION": "Equip the Chains. NL ${modID}:Weapon_Strike+."
   },
   "${modID}:Riposte": {
     "NAME": "Riposte",
@@ -884,7 +901,8 @@
   },
   "${modID}:ForWrathForRuin": {
     "NAME": "For Wrath, For Ruin",
-    "DESCRIPTION": "${modID}:Weapon_Strike ALL enemies !M! times. NL ${modID}:Drop your weapon."
+    "DESCRIPTION": "${modID}:Weapon_Strike ALL enemies !M! times. NL ${modID}:Drop your weapon.",
+    "UPGRADE_DESCRIPTION": "${modID}:Weapon_Strike+ ALL enemies !M! times. NL ${modID}:Drop your weapon."
   },
   "${modID}:ACookingSkill": {
     "NAME": "A Cooking Skill",
@@ -945,7 +963,8 @@
   },
   "${modID}:Counterhit": {
     "NAME": "Counterhit",
-    "DESCRIPTION": "Whenever an attack makes you lose HP, ${modID}:Weapon_Strike the attacker."
+    "DESCRIPTION": "Whenever an attack makes you lose HP, ${modID}:Weapon_Strike the attacker.",
+    "UPGRADE_DESCRIPTION": "Whenever an attack makes you lose HP, ${modID}:Weapon_Strike+ the attacker."
   },
   "${modID}:Helmet": {
     "NAME": "Helmet",
@@ -1023,7 +1042,8 @@
   },
   "${modID}:AllInStrike": {
     "NAME": "Strike",
-    "DESCRIPTION": "Retain. NL ${modID}:Weapon_Strike. NL Exhaust."
+    "DESCRIPTION": "Retain. NL ${modID}:Weapon_Strike. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Retain. NL ${modID}:Weapon_Strike+. NL Exhaust."
   },
   "${modID}:ScrapDagger": {
     "NAME": "Scrap Dagger",
