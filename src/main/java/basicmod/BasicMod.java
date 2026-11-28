@@ -8,7 +8,9 @@ import basicmod.character.CharFar;
 import basicmod.character.TheGladiator;
 import basicmod.character.TheHoarder;
 import basicmod.potions.BasePotion;
+import basicmod.powers.PotentPotionsPower;
 import basicmod.relics.BaseRelic;
+import basicmod.ui.ScrapShopScreen;
 import basicmod.util.GeneralUtils;
 import basicmod.util.KeywordInfo;
 import basicmod.util.Sounds;
@@ -25,7 +27,10 @@ import com.evacipated.cardcrawl.modthespire.Patcher;
 import com.evacipated.cardcrawl.modthespire.lib.SpireInitializer;
 import com.google.gson.Gson;
 import com.megacrit.cardcrawl.core.Settings;
+import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.localization.*;
+import com.megacrit.cardcrawl.potions.AbstractPotion;
+import com.megacrit.cardcrawl.powers.AbstractPower;
 import com.megacrit.cardcrawl.unlock.UnlockTracker;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -44,7 +49,8 @@ public class BasicMod implements
         EditStringsSubscriber,
         EditKeywordsSubscriber,
         AddAudioSubscriber,
-        PostInitializeSubscriber {
+        PostInitializeSubscriber,
+        PostPotionUseSubscriber {
     public static ModInfo info;
     public static String modID; //Edit your pom.xml to change this
     static { loadModInfo(); }
@@ -117,6 +123,17 @@ public class BasicMod implements
                 .packageFilter(BasePotion.class)
                 .any(BasePotion.class, (info, potion) ->
                         BaseMod.addPotion(potion.getClass(), null, null, null, potion.ID, potion.playerClass));
+
+        //The Tinkering Tools shop. Made here because it reads UI strings, which are loaded by now.
+        BaseMod.addCustomScreen(new ScrapShopScreen());
+    }
+
+    @Override
+    public void receivePostPotionUse(AbstractPotion potion) {
+        //Potent Potions is used up by the next potion.
+        AbstractPower pow = AbstractDungeon.player.getPower(PotentPotionsPower.POWER_ID);
+        if (pow instanceof PotentPotionsPower)
+            ((PotentPotionsPower) pow).onPotionUsed();
     }
 
     /*----------Localization----------*/

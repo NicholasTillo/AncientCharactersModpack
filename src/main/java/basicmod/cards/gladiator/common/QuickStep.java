@@ -1,5 +1,6 @@
 package basicmod.cards.gladiator.common;
 
+import basicmod.actions.Gladiator.EquipWeaponAction;
 import basicmod.cards.BaseCard;
 import basicmod.cards.gladiator.Weapon;
 import basicmod.character.TheGladiator;
@@ -20,12 +21,12 @@ public class QuickStep extends BaseCard {
 
     public QuickStep() {
         super(ID, info);
-        setBlock(8);
+        setBlock(8, 3);
     }
 
     @Override
     public void use(AbstractPlayer p, AbstractMonster m) {
-        Weapon.drop(p);
+        addToBot(new EquipWeaponAction(p, Weapon.NONE));
         addToBot(new GainBlockAction(p, p, block));
     }
 }

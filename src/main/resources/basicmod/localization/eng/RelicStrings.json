@@ -82,5 +82,19 @@
     "DESCRIPTIONS": [
       "Whenever you #yBurnout, only #b1 card is turned into a #yBurn instead of #b3."
     ]
+  },
+  "${modID}:TinkeringTools": {
+    "NAME": "Tinkering Tools",
+    "FLAVOR": "PLACEHOLDER",
+    "DESCRIPTIONS": [
+      "#yRight #yclick during your turn in combat to craft cards from the #yScrap in your hand. Crafted cards go into your hand for this combat."
+    ]
+  },
+  "${modID}:Arsenal": {
+    "NAME": "Arsenal",
+    "FLAVOR": "PLACEHOLDER",
+    "DESCRIPTIONS": [
+      "Start each combat with the #ySword equipped. NL #yEquip cards change your weapon. #yWeapon #yStrikes use the equipped weapon's damage and effect. Without a weapon, they deal 2 damage."
+    ]
   }
 }

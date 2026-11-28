@@ -22,7 +22,7 @@ public class RallyingCry extends BaseCard {
 
     public RallyingCry() {
         super(ID, info);
-        setMagic(2);
+        setMagic(2, 1);
     }
 
     @Override

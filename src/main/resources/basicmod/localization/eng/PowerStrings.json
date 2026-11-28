@@ -216,5 +216,207 @@
     "DESCRIPTIONS": [
       "OVERHEATING, All Candles Ablaze"
     ]
+  },
+  "${modID}:AmplifyPower": {
+    "NAME": "Amplify",
+    "DESCRIPTIONS": [
+      "The next card you play gains double Block.",
+      "The next #b",
+      " cards you play gain double Block."
+    ]
+  },
+  "${modID}:EvilRingPower": {
+    "NAME": "Evil Ring",
+    "DESCRIPTIONS": [
+      "At the start of your turn, discard #b",
+      " card(s) and gain #b",
+      " Energy."
+    ]
+  },
+  "${modID}:CoverInTrashPower": {
+    "NAME": "Cover in Trash",
+    "DESCRIPTIONS": [
+      "At the end of your turn, if you have a Scrap in hand, gain #b",
+      " Plated Armor."
+    ]
+  },
+  "${modID}:LeadToGoldPower": {
+    "NAME": "Lead To Gold",
+    "DESCRIPTIONS": [
+      "Whenever you draw a Status, Exhaust it and add #b",
+      " Scrap into your hand."
+    ]
+  },
+  "${modID}:OverflowingTrashPower": {
+    "NAME": "Overflowing Trash",
+    "DESCRIPTIONS": [
+      "At the start of your turn, Mill #b",
+      "."
+    ]
+  },
+  "${modID}:RecyclerPower": {
+    "NAME": "Recycler",
+    "DESCRIPTIONS": [
+      "At the start of your turn, you may return a card from your discard pile to your hand.",
+      "At the start of your turn, you may return up to #b",
+      " cards from your discard pile to your hand."
+    ]
+  },
+  "${modID}:GainBlockPower": {
+    "NAME": "Gain Block",
+    "DESCRIPTIONS": [
+      "Whenever a card is returned from your discard pile to your hand, gain #b",
+      " Block."
+    ]
+  },
+  "${modID}:PotentPotionsPower": {
+    "NAME": "Potent Potions",
+    "DESCRIPTIONS": [
+      "The next potion you use is twice as effective.",
+      "The next #b",
+      " potions you use are twice as effective."
+    ]
+  },
+  "${modID}:ToxicScrapsPower": {
+    "NAME": "Toxic Scraps",
+    "DESCRIPTIONS": [
+      "Whenever you Mill a card, a random enemy gets #b",
+      " Poison, Weak, Vulnerable or Strength loss for this turn, at random."
+    ]
+  },
+  "${modID}:ScrapweakPower": {
+    "NAME": "Scrapweak",
+    "DESCRIPTIONS": [
+      "Whenever you draw a Scrap, this takes #b",
+      " damage."
+    ]
+  },
+  "${modID}:TrashSpikesPower": {
+    "NAME": "Trash Spikes",
+    "DESCRIPTIONS": [
+      "At the end of your turn, if an enemy intends to attack, add #b",
+      " Scrap into your discard pile."
+    ]
+  },
+  "${modID}:DeepPocketsPower": {
+    "NAME": "Deep Pockets",
+    "DESCRIPTIONS": [
+      "Your Scrap have Retain."
+    ]
+  },
+  "${modID}:BuriedAlivePower": {
+    "NAME": "Buried Alive",
+    "DESCRIPTIONS": [
+      "Whenever a card is put into your discard pile, deal #b",
+      " damage to a random enemy."
+    ]
+  },
+  "${modID}:SuperLizardPower": {
+    "NAME": "Super Lizard",
+    "DESCRIPTIONS": [
+      "At the end of your turn, play #b",
+      " random Lizard card(s).",
+      " random upgraded Lizard card(s)."
+    ]
+  },
+  "${modID}:MemoriesOfViolencePower": {
+    "NAME": "Memories Of Violence",
+    "DESCRIPTIONS": [
+      "You may drag the top card of your discard pile to play it. It is Exhausted."
+    ]
+  },
+  "${modID}:WeaponPower": {
+    "NAME": "Weapon",
+    "DESCRIPTIONS": [
+      "Weapon Strikes deal 6 damage."
+    ]
+  },
+  "${modID}:BleedPower": {
+    "NAME": "Bleed",
+    "DESCRIPTIONS": ["At the start of its turn, loses #b", " HP. Bleed does not go down."]
+  },
+  "${modID}:AdvantagePower": {
+    "NAME": "Advantage",
+    "DESCRIPTIONS": ["Your attacks deal #b", "% more damage to enemies with #yWeak."]
+  },
+  "${modID}:WeaponLoadingPower": {
+    "NAME": "Weapon Loading",
+    "DESCRIPTIONS": ["At the start of your turn, equip a random weapon.", "At the start of your turn, equip a random weapon #b", " times."]
+  },
+  "${modID}:AmbidextrousPower": {
+    "NAME": "Ambidextrous",
+    "DESCRIPTIONS": ["Whenever you swap weapons, gain #b", " #yStrength."]
+  },
+  "${modID}:ProtectiveSwapPower": {
+    "NAME": "Protective Swap",
+    "DESCRIPTIONS": ["Whenever you swap weapons, gain #b", " #yBlock."]
+  },
+  "${modID}:LightFootedPower": {
+    "NAME": "Light Footed",
+    "DESCRIPTIONS": ["At the start of your turn, if you swapped weapons last turn, draw #b", " cards."]
+  },
+  "${modID}:CounterhitPower": {
+    "NAME": "Counterhit",
+    "DESCRIPTIONS": ["Whenever an attack makes you lose HP, #yWeapon #yStrike the attacker.", "Whenever an attack makes you lose HP, #yWeapon #yStrike the attacker #b", " times."]
+  },
+  "${modID}:HelmetPower": {
+    "NAME": "Helmet",
+    "DESCRIPTIONS": ["Whenever you play a card that costs 2 or more, gain #b", " #yBlock."]
+  },
+  "${modID}:FleetFootworkPower": {
+    "NAME": "Fleet Footwork",
+    "DESCRIPTIONS": ["While you are unarmed, you have #b", " more #yDexterity."]
+  },
+  "${modID}:TrapPower": {
+    "NAME": "Trap",
+    "DESCRIPTIONS": ["The next time this enemy attacks, it takes #b", " damage."]
+  },
+  "${modID}:BannerPower": {
+    "NAME": "Banner",
+    "DESCRIPTIONS": ["Next turn, gain #b", " temporary #yStrength."]
+  },
+  "${modID}:HewPower": {
+    "NAME": "Hew",
+    "DESCRIPTIONS": ["Your next Attack costs #b", " less."]
+  },
+  "${modID}:ParryPower": {
+    "NAME": "Parry",
+    "DESCRIPTIONS": ["Every 3rd Attack you play each turn, gain #b", " #yBlock."]
+  },
+  "${modID}:TauntedPower": {
+    "NAME": "Taunted",
+    "DESCRIPTIONS": ["On its turn, this enemy attacks you for #b", " damage instead of its usual move."]
+  },
+  "${modID}:DualWieldPower": {
+    "NAME": "Dual Wield",
+    "DESCRIPTIONS": ["You can hold two weapons. #yWeapon #yStrikes hit once with each hand; an empty hand punches."]
+  },
+  "${modID}:WeaponVersatilityPower": {
+    "NAME": "Weapon Versatility",
+    "DESCRIPTIONS": ["Whenever you deal attack damage, #yWeapon #yStrike that enemy for each hit.", "Whenever you deal attack damage, #yWeapon #yStrike that enemy #b", " times for each hit."]
+  },
+  "${modID}:ToTheWinnerPower": {
+    "NAME": "To The Winner",
+    "DESCRIPTIONS": ["At the end of combat, gain #b", " #yGold."]
+  },
+  "${modID}:AllInPower": {
+    "NAME": "All In",
+    "DESCRIPTIONS": ["At the start of your turn, add #b", " Strike(s) with #yRetain and #yExhaust to your hand. They cost 0 that turn.", " upgraded Strike(s) with #yRetain and #yExhaust to your hand. They cost 0 that turn."]
+  },
+  "${modID}:FreedomPower": {
+    "NAME": "Freedom",
+    "DESCRIPTIONS": ["All cards are free. X cards use all your energy without spending it."]
+  },
+  "${modID}:MechaFormPower": {
+    "NAME": "Mecha Form",
+    "DESCRIPTIONS": ["Block from cards and attack damage are multiplied by #b", ". At the start of your turn, draw until you have 10 cards."]
+  },
+  "${modID}:ExpertTinkeringPower": {
+    "NAME": "Expert Tinkering",
+    "DESCRIPTIONS": ["Cards crafted from #yScrap are #b", "% more effective."]
+  },
+  "${modID}:BetterMerchandisePower": {
+    "NAME": "Better Merchandise",
+    "DESCRIPTIONS": ["Cards you craft at the #yTinkering #yTools arrive upgraded."]
   }
 }

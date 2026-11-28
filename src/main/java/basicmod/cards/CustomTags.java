@@ -7,4 +7,5 @@ import com.megacrit.cardcrawl.cards.AbstractCard;
 public class CustomTags {
     @SpireEnum public static AbstractCard.CardTags WAX; //Waning Wax cards
     @SpireEnum public static AbstractCard.CardTags WAX_MAGIC; //This card's !M! is a wax amount, so Wax Mastery adds to it
+    @SpireEnum public static AbstractCard.CardTags SCRAP; //Scrap cards, spent by the Hoarder's starting relic
 }

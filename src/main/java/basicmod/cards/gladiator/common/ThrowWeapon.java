@@ -1,5 +1,6 @@
 package basicmod.cards.gladiator.common;
 
+import basicmod.actions.Gladiator.EquipWeaponAction;
 import basicmod.cards.BaseCard;
 import basicmod.cards.gladiator.Weapon;
 import basicmod.character.TheGladiator;
@@ -22,12 +23,12 @@ public class ThrowWeapon extends BaseCard {
 
     public ThrowWeapon() {
         super(ID, info);
-        setDamage(8);
+        setDamage(8, 3);
     }
 
     @Override
     public void use(AbstractPlayer p, AbstractMonster m) {
         addToBot(new DamageAction(m, new DamageInfo(p, damage, DamageInfo.DamageType.NORMAL), AbstractGameAction.AttackEffect.BLUNT_LIGHT));
-        Weapon.drop(p);
+        addToBot(new EquipWeaponAction(p, Weapon.NONE));
     }
 }

@@ -4,11 +4,10 @@ import basemod.BaseMod;
 import basemod.abstracts.CustomEnergyOrb;
 import basemod.abstracts.CustomPlayer;
 import basemod.animations.AbstractAnimation;
-import basicmod.cards.apostle.basic.AgonizingWords;
-import basicmod.cards.apostle.basic.Defend;
-import basicmod.cards.apostle.basic.Strike;
-import basicmod.cards.apostle.basic.WaxShield;
-import basicmod.relics.SmolderingWick;
+import basicmod.cards.hoarder.basic.Dredge;
+import basicmod.cards.hoarder.basic.HoarderDefend;
+import basicmod.cards.hoarder.basic.HoarderStrike;
+import basicmod.relics.TinkeringTools;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.g2d.BitmapFont;
 import com.badlogic.gdx.math.MathUtils;
@@ -47,7 +46,7 @@ public class TheHoarder extends CustomPlayer {
     public static class Meta {
         //These are used to identify your character, as well as your character's card color.
         //Library color is basically the same as card color, but you need both because that's how the game was made.
-        @SpireEnum
+        @SpireEnum(name = "THE_HOARDER")
         public static PlayerClass YOUR_CHARACTER;
         @SpireEnum(name = "CHARACTER_STEEL_COLOR") // These two MUST match. Change it to something unique for your character.
         public static AbstractCard.CardColor CARD_COLOR;
@@ -148,16 +147,16 @@ public class TheHoarder extends CustomPlayer {
         ArrayList<String> retVal = new ArrayList<>();
         //List of IDs of cards for your starting deck.
         //If you want multiple of the same card, you have to add it multiple times.
-        retVal.add(Strike.ID);
-        retVal.add(Strike.ID);
-        retVal.add(Strike.ID);
-        retVal.add(Strike.ID);
-        retVal.add(Defend.ID);
-        retVal.add(Defend.ID);
-        retVal.add(Defend.ID);
-        retVal.add(Defend.ID);
-        retVal.add(AgonizingWords.ID);
-        retVal.add(WaxShield.ID);
+        retVal.add(HoarderStrike.ID);
+        retVal.add(HoarderStrike.ID);
+        retVal.add(HoarderStrike.ID);
+        retVal.add(HoarderStrike.ID);
+        retVal.add(HoarderDefend.ID);
+        retVal.add(HoarderDefend.ID);
+        retVal.add(HoarderDefend.ID);
+        retVal.add(HoarderDefend.ID);
+        retVal.add(HoarderDefend.ID);
+        retVal.add(Dredge.ID);
 
         return retVal;
     }
@@ -166,7 +165,7 @@ public class TheHoarder extends CustomPlayer {
     public ArrayList<String> getStartingRelics() {
         ArrayList<String> retVal = new ArrayList<>();
         //IDs of starting relics. You can have multiple, but one is recommended.
-        retVal.add(SmolderingWick.ID);
+        retVal.add(TinkeringTools.ID);
 
         return retVal;
     }

@@ -12,5 +12,43 @@
       "This": "Contains pairs of Strings, used to get values based on keys.",
       "This is a key": "This is a value."
     }
+  },
+  "${modID}:ScrapShop": {
+    "TEXT": [
+      "Leave",
+      "Scrap in hand: "
+    ]
+  },
+  "${modID}:Weapons": {
+    "TEXT_DICT": {
+      "SWORD": "Sword",
+      "SWORD_DESC": "Weapon Strikes deal 6 damage (9 if upgraded).",
+      "WARPICK": "Warpick",
+      "WARPICK_DESC": "Weapon Strikes deal 6 damage and apply 1 Vulnerable (8 and 2 if upgraded).",
+      "CLUB_AND_SHIELD": "Club & Shield",
+      "CLUB_AND_SHIELD_DESC": "Weapon Strikes deal 3 damage and gain 3 Block (4 and 4 if upgraded).",
+      "CLEAVER": "Cleaver",
+      "CLEAVER_DESC": "Weapon Strikes deal 8 damage, then Exhaust a card in your hand (11 damage if upgraded).",
+      "BROADSWORD": "Broadsword",
+      "BROADSWORD_DESC": "Weapon Strikes deal 14 damage (18 if upgraded).",
+      "SHIV": "Shiv",
+      "SHIV_DESC": "Weapon Strikes deal 4 damage (6 if upgraded).",
+      "NONE": "Unarmed",
+      "NONE_DESC": "No weapon equipped. Weapon Strikes deal 2 damage (3 if upgraded).",
+      "METEOR_HAMMER": "Meteor Hammer",
+      "METEOR_HAMMER_DESC": "Weapon Strikes deal 4 damage and draw 1 card (6 and 1 if upgraded).",
+      "GLASS_CANNON": "Glass Cannon",
+      "GLASS_CANNON_DESC": "Weapon Strikes deal 20 damage (26 if upgraded). If the hit does not kill, the Glass Cannon breaks and you are unarmed.",
+      "BOLAS": "Bolas",
+      "BOLAS_DESC": "Weapon Strikes deal 4 damage and apply 2 Weak (6 and 3 if upgraded).",
+      "TRAINING_GLOVES": "Training Gloves",
+      "TRAINING_GLOVES_DESC": "Weapon Strikes deal 4 damage and gain 1 Strength (6 and 1 if upgraded).",
+      "HOOK_CLAWS": "Hook Claws",
+      "HOOK_CLAWS_DESC": "Weapon Strikes deal 4 damage and apply 1 Bleed (6 and 1 if upgraded).",
+      "WARHAMMER": "Warhammer",
+      "WARHAMMER_DESC": "Weapon Strikes deal 12 damage (16 if upgraded).",
+      "CHAINS": "Chains",
+      "CHAINS_DESC": "Weapon Strikes deal 5 damage twice (7 twice if upgraded)."
+    }
   }
 }

@@ -419,7 +419,7 @@
   },
   "${modID}:GladiatorStrike": {
     "NAME": "Strike",
-    "DESCRIPTION": "Deal !D! damage."
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage."
   },
   "${modID}:GladiatorDefend": {
     "NAME": "Defend",
@@ -427,31 +427,27 @@
   },
   "${modID}:EquipWarpick": {
     "NAME": "Equip Warpick",
-    "DESCRIPTION": "Equip the Warpick. NL Deal !D! damage. NL Apply 1 Vulnerable."
-  },
-  "${modID}:EquipShieldAndMace": {
-    "NAME": "Equip Shield and Mace",
-    "DESCRIPTION": "Equip the Shield and Mace. NL Gain 4 Block. NL Deal !D! damage."
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage and apply !M! Vulnerable. NL Equip the ${modID}:Warpick."
   },
   "${modID}:QuickSwing": {
     "NAME": "Quick Swing",
-    "DESCRIPTION": "Swing your weapon. NL Gain !B! Block."
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage. NL Gain !B! Block."
   },
   "${modID}:DoubleSwing": {
     "NAME": "Double Swing",
-    "DESCRIPTION": "Swing your weapon at a random enemy !M! times."
+    "DESCRIPTION": "${modID}:Weapon_Strike a random enemy !M! times for !D! damage."
   },
   "${modID}:TipTap": {
     "NAME": "Tip Tap",
-    "DESCRIPTION": "Swing your weapon twice at half damage."
+    "DESCRIPTION": "${modID}:Weapon_Strike twice at half damage (!D!)."
   },
   "${modID}:QuickStep": {
     "NAME": "Quick Step",
-    "DESCRIPTION": "Drop your weapon. NL Gain !B! Block."
+    "DESCRIPTION": "${modID}:Drop your weapon. NL Gain !B! Block."
   },
   "${modID}:ThrowWeapon": {
     "NAME": "Throw Weapon",
-    "DESCRIPTION": "Deal !D! damage. NL Drop your weapon."
+    "DESCRIPTION": "Deal !D! damage. NL ${modID}:Drop your weapon."
   },
   "${modID}:RallyingCry": {
     "NAME": "Rallying Cry",
@@ -460,6 +456,634 @@
   "${modID}:Prep": {
     "NAME": "Prep",
     "DESCRIPTION": "Your next Attack deals double damage."
+  },
+  "${modID}:HoarderStrike": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "${modID}:HoarderDefend": {
+    "NAME": "Defend",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "${modID}:Dredge": {
+    "NAME": "Dredge",
+    "DESCRIPTION": "Add a ${modID}:Scrap into your hand. NL Put a card from your discard pile into your hand."
+  },
+  "${modID}:Scrap": {
+    "NAME": "Scrap",
+    "DESCRIPTION": "Unplayable. NL ${modID}:Scrap."
+  },
+  "${modID}:ScrapBlast": {
+    "NAME": "Scrap Blast",
+    "DESCRIPTION": "Deal !D! damage. NL Add a ${modID}:Scrap into your hand."
+  },
+  "${modID}:ScrapBlock": {
+    "NAME": "Scrap Block",
+    "DESCRIPTION": "Gain !B! Block. NL Add a ${modID}:Scrap into your hand."
+  },
+  "${modID}:FaultyPistol": {
+    "NAME": "Faulty Pistol",
+    "DESCRIPTION": "Deal !D! damage. NL This card becomes a ${modID}:Scrap."
+  },
+  "${modID}:ScrapCape": {
+    "NAME": "Scrap Cape",
+    "DESCRIPTION": "Gain !B! Block. NL This card becomes a ${modID}:Scrap."
+  },
+  "${modID}:ShrinkRay": {
+    "NAME": "Shrink Ray",
+    "DESCRIPTION": "Gain !B! Block. NL Enemy loses !M! Strength this turn."
+  },
+  "${modID}:FranticScramble": {
+    "NAME": "Frantic Scramble",
+    "DESCRIPTION": "Gain !B! Block. NL Discard a card at random."
+  },
+  "${modID}:BoxingGlove": {
+    "NAME": "Boxing Glove",
+    "DESCRIPTION": "Deal !D! damage. NL Add a ${modID}:Scrap into your hand."
+  },
+  "${modID}:FiveSecondRule": {
+    "NAME": "5 Second Rule",
+    "DESCRIPTION": "Put the top card of your discard pile into your hand. NL This card becomes a ${modID}:Scrap.",
+    "UPGRADE_DESCRIPTION": "Retain. NL Put the top card of your discard pile into your hand. NL This card becomes a ${modID}:Scrap."
+  },
+  "${modID}:DoubleScrap": {
+    "NAME": "Double Scrap",
+    "DESCRIPTION": "Deal !D! damage. NL If you have a ${modID}:Scrap in hand, deal it twice."
+  },
+  "${modID}:ScrewFlick": {
+    "NAME": "Screw Flick",
+    "DESCRIPTION": "Deal !D! damage. NL If this is discarded or milled, return it to your hand."
+  },
+  "${modID}:Upgrade": {
+    "NAME": "Upgrade",
+    "DESCRIPTION": "Deal !D! damage. NL If you have a ${modID}:Scrap in hand, Upgrade a card in your hand."
+  },
+  "${modID}:StaticFriction": {
+    "NAME": "Static Friction",
+    "DESCRIPTION": "Deal !D! damage to a random enemy. NL Return a random card from your discard pile to your hand. If it is a ${modID}:Scrap, hit again."
+  },
+  "${modID}:Pulverize": {
+    "NAME": "Pulverize",
+    "DESCRIPTION": "Deal !D! damage !M! times. NL Return a card from your discard pile to your hand."
+  },
+  "${modID}:GrabbyHand": {
+    "NAME": "Grabby Hand",
+    "DESCRIPTION": "${modID}:Mill !M!. NL Return a card from your discard pile to your hand. NL Exhaust."
+  },
+  "${modID}:WastefulSlash": {
+    "NAME": "Wasteful Slash",
+    "DESCRIPTION": "Deal !D! damage. NL ${modID}:Mill !M!."
+  },
+  "${modID}:TrashCape": {
+    "NAME": "Trash Cape",
+    "DESCRIPTION": "${modID}:Mill !M!. NL Gain Block equal to the number of cards in your discard pile."
+  },
+  "${modID}:TrashBoomerang": {
+    "NAME": "Trash Boomerang",
+    "DESCRIPTION": "Deal !D! damage to a random enemy !M! times. NL When this is returned from your discard pile to your hand, play it."
+  },
+  "${modID}:TopDeck": {
+    "NAME": "Top Deck",
+    "DESCRIPTION": "Gain !B! Block. NL Put a card from your discard pile on top of your draw pile."
+  },
+  "${modID}:RustyLance": {
+    "NAME": "Rusty Lance",
+    "DESCRIPTION": "Deal !D! damage. NL When this is returned from your discard pile to your hand, gain !B! Block."
+  },
+  "${modID}:Amplify": {
+    "NAME": "Amplify",
+    "DESCRIPTION": "Double the Block of the next card you play. NL Exhaust."
+  },
+  "${modID}:LizardKick": {
+    "NAME": "Lizard Kick",
+    "DESCRIPTION": "Deal !D! damage !M! times."
+  },
+  "${modID}:LizardFlip": {
+    "NAME": "Lizard Flip",
+    "DESCRIPTION": "Gain !B! Block. NL Draw 1 card. NL Discard 1 card."
+  },
+  "${modID}:DropTail": {
+    "NAME": "Drop Tail",
+    "DESCRIPTION": "Discard your hand. NL Gain !B! Block for each card discarded."
+  },
+  "${modID}:Maintain": {
+    "NAME": "Maintain",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies !M! times. NL Retain a card this turn."
+  },
+  "${modID}:ScrapSteal": {
+    "NAME": "Scrap Steal",
+    "DESCRIPTION": "Remove all Block from an enemy. NL Add !M! ${modID}:Scrap into your hand. NL Exhaust."
+  },
+  "${modID}:ScrapCannon": {
+    "NAME": "Scrap Cannon",
+    "DESCRIPTION": "Deal !D! damage. NL Deals !M! additional damage for each ${modID}:Scrap made this combat."
+  },
+  "${modID}:CollectLeftovers": {
+    "NAME": "Collect Leftovers",
+    "DESCRIPTION": "Shuffle a ${modID}:Scrap into your draw pile for each card played this turn."
+  },
+  "${modID}:MagnetShield": {
+    "NAME": "Magnet Shield",
+    "DESCRIPTION": "Gain !B! Block. NL If the enemy intends to attack, add a ${modID}:Scrap into your hand."
+  },
+  "${modID}:EvilRing": {
+    "NAME": "Evil Ring",
+    "DESCRIPTION": "At the start of your turn, discard a card and gain [E] ."
+  },
+  "${modID}:RecursiveScrap": {
+    "NAME": "Recursive Scrap",
+    "DESCRIPTION": "Add a ${modID}:Scrap into your discard pile. NL When this is returned from your discard pile to your hand, add a ${modID}:Scrap into your hand."
+  },
+  "${modID}:OverheatingTrash": {
+    "NAME": "Overheating Trash",
+    "DESCRIPTION": "Exhaust any number of cards in your hand. Add a ${modID}:Scrap into your hand for each. NL Deal !D! damage to a random enemy for each ${modID}:Scrap Exhausted.",
+    "EXTENDED_DESCRIPTION": ["Choose any number of cards to Exhaust."]
+  },
+  "${modID}:Trash": {
+    "NAME": "Trash",
+    "DESCRIPTION": "Discard 2 cards. NL Add !M! ${modID}:Scrap into your hand."
+  },
+  "${modID}:ReshapeScrap": {
+    "NAME": "Reshape Scrap",
+    "DESCRIPTION": "Deal !D! damage. NL Transform a random ${modID}:Scrap in your hand into a Scrap Shield."
+  },
+  "${modID}:ScrapShield": {
+    "NAME": "Scrap Shield",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "${modID}:EggTimer": {
+    "NAME": "Egg Timer",
+    "DESCRIPTION": "Deal !D! damage. NL If this is in your hand at the end of your turn, it becomes a ${modID}:Scrap."
+  },
+  "${modID}:CoverInTrash": {
+    "NAME": "Cover in Trash",
+    "DESCRIPTION": "At the end of your turn, if you have a ${modID}:Scrap in hand, gain !M! Plated Armor."
+  },
+  "${modID}:LeadToGold": {
+    "NAME": "Lead To Gold",
+    "DESCRIPTION": "Whenever you draw a Status, Exhaust it and add a ${modID}:Scrap into your hand."
+  },
+  "${modID}:OverflowingTrash": {
+    "NAME": "Overflowing Trash",
+    "DESCRIPTION": "At the start of your turn, ${modID}:Mill !M!."
+  },
+  "${modID}:Mindsculpt": {
+    "NAME": "Mindsculpt",
+    "DESCRIPTION": "${modID}:Mill half of your draw pile."
+  },
+  "${modID}:TrashWave": {
+    "NAME": "Trash Wave",
+    "DESCRIPTION": "Can only be played if you have !M! or more cards in your discard pile. NL Deal !D! damage to ALL enemies.",
+    "EXTENDED_DESCRIPTION": ["I need more cards in my discard pile."]
+  },
+  "${modID}:Illuminate": {
+    "NAME": "Illuminate",
+    "DESCRIPTION": "Gain !B! Block. NL When this is returned from your discard pile to your hand, play it."
+  },
+  "${modID}:TrashPile": {
+    "NAME": "Trash Pile",
+    "DESCRIPTION": "Unplayable. NL When this is returned from your discard pile to your hand, gain !B! Block."
+  },
+  "${modID}:Recycler": {
+    "NAME": "Recycler",
+    "DESCRIPTION": "At the start of your turn, you may return a card from your discard pile to your hand."
+  },
+  "${modID}:Reuse": {
+    "NAME": "Reuse",
+    "DESCRIPTION": "Draw a card for each card put into your discard pile this turn."
+  },
+  "${modID}:Reduce": {
+    "NAME": "Reduce",
+    "DESCRIPTION": "Discard a card. NL Gain [E] .",
+    "UPGRADE_DESCRIPTION": "Retain. NL Discard a card. NL Gain [E] ."
+  },
+  "${modID}:GlartPunch": {
+    "NAME": "Glart Punch",
+    "DESCRIPTION": "Deal !D! damage. NL Draw 1 card. NL When this is returned from your discard pile to your hand, add a copy of it into your hand."
+  },
+  "${modID}:GainBlock": {
+    "NAME": "Gain Block",
+    "DESCRIPTION": "Whenever a card is returned from your discard pile to your hand, gain !M! Block."
+  },
+  "${modID}:GenericBlast": {
+    "NAME": "Generic Blast",
+    "DESCRIPTION": "Deal !D! damage. NL Deals !M! additional damage for each Colorless card played this combat."
+  },
+  "${modID}:PotentPotions": {
+    "NAME": "Potent Potions",
+    "DESCRIPTION": "Double the effectiveness of the next potion you use. NL Exhaust."
+  },
+  "${modID}:LizardArmour": {
+    "NAME": "Lizard Armour",
+    "DESCRIPTION": "Gain !M! Dexterity. NL When this is returned from your discard pile to your hand, play it."
+  },
+  "${modID}:LizardStomp": {
+    "NAME": "Lizard Stomp",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "${modID}:TailWhip": {
+    "NAME": "Tail Whip",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Apply !M! Weak to the target."
+  },
+  "${modID}:TrashBlast": {
+    "NAME": "Trash Blast",
+    "DESCRIPTION": "Deal damage equal to the number of cards in your discard pile. NL (Deals !D! damage.)"
+  },
+  "${modID}:TinyMaker": {
+    "NAME": "Tiny Maker",
+    "DESCRIPTION": "${modID}:Mill 3. NL If this is discarded or milled, apply !M! Weak to ALL enemies."
+  },
+  "${modID}:ToxicScraps": {
+    "NAME": "Toxic Scraps",
+    "DESCRIPTION": "Whenever you ${modID}:Mill a card, apply Poison, Weak, Vulnerable or Strength loss for this turn to a random enemy."
+  },
+  "${modID}:PirateFoxy": {
+    "NAME": "Pirate Foxy",
+    "DESCRIPTION": "Deal !D! damage. NL If you have a ${modID}:Scrap in hand, apply !M! Vulnerable."
+  },
+  "${modID}:ScrapBeak": {
+    "NAME": "Scrap Beak",
+    "DESCRIPTION": "Apply Scrapweak to an enemy: whenever you draw a ${modID}:Scrap, it takes !M! damage. NL Exhaust."
+  },
+  "${modID}:TrashSpikes": {
+    "NAME": "Trash Spikes",
+    "DESCRIPTION": "At the end of your turn, if an enemy intends to attack, add a ${modID}:Scrap into your discard pile."
+  },
+  "${modID}:DrawMany": {
+    "NAME": "Draw Many",
+    "DESCRIPTION": "Draw !M! cards. NL For each 0-cost or Status card drawn, draw another card. Repeat."
+  },
+  "${modID}:GrossClaws": {
+    "NAME": "Gross Claws",
+    "DESCRIPTION": "Retain. NL Deal !D! damage. NL Apply !M! Vulnerable. NL Swaps between Vulnerable and Weak each turn.",
+    "EXTENDED_DESCRIPTION": ["Retain. NL Deal !D! damage. NL Apply !M! Weak. NL Swaps between Vulnerable and Weak each turn."]
+  },
+  "${modID}:ScrapMama": {
+    "NAME": "Scrap Mama",
+    "DESCRIPTION": "Deal !M! damage for each ${modID}:Scrap in your discard pile. NL (Deals !D! damage.)"
+  },
+  "${modID}:SnakeOilBusiness": {
+    "NAME": "Snake Oil Business",
+    "DESCRIPTION": "Exhaust any number of ${modID}:Scrap in your hand. NL Gain !M! Gold for each. NL Exhaust.",
+    "EXTENDED_DESCRIPTION": ["Choose any number of Scrap to Exhaust.", "I need a Scrap in my hand."]
+  },
+  "${modID}:Golem": {
+    "NAME": "Golem",
+    "DESCRIPTION": "Gain !B! Block. NL Deal !D! damage."
+  },
+  "${modID}:AnimateBody": {
+    "NAME": "Animate Body",
+    "DESCRIPTION": "Turn every ${modID}:Scrap in your hand, draw pile and discard pile into a Golem."
+  },
+  "${modID}:BeaverForm": {
+    "NAME": "Beaver Form",
+    "DESCRIPTION": "Deal !D! damage. NL Turn each ${modID}:Scrap in your hand into a Beaver Form."
+  },
+  "${modID}:TrashEverything": {
+    "NAME": "Trash Everything",
+    "DESCRIPTION": "Exhaust your hand. NL Add a ${modID}:Scrap into your hand for each card Exhausted."
+  },
+  "${modID}:DeepPockets": {
+    "NAME": "Deep Pockets",
+    "DESCRIPTION": "Your ${modID}:Scrap have Retain."
+  },
+  "${modID}:RefinedTrash": {
+    "NAME": "Refined Trash",
+    "DESCRIPTION": "Deal !D! damage. NL Whenever this is returned to your hand from your discard pile, permanently increase its damage by !M!."
+  },
+  "${modID}:XMarksTheSpot": {
+    "NAME": "X Marks the Spot",
+    "DESCRIPTION": "Add !M! random upgraded rare colorless cards into your discard pile. They cost 0 this combat. NL Exhaust."
+  },
+  "${modID}:Rummage": {
+    "NAME": "Rummage",
+    "DESCRIPTION": "Fill your hand with random cards from your discard pile. NL Exhaust."
+  },
+  "${modID}:BuriedAlive": {
+    "NAME": "Buried Alive",
+    "DESCRIPTION": "Whenever a card is put into your discard pile, deal !M! damage to a random enemy."
+  },
+  "${modID}:SuperLizard": {
+    "NAME": "Super Lizard",
+    "DESCRIPTION": "At the end of your turn, play a random Lizard card.",
+    "UPGRADE_DESCRIPTION": "At the end of your turn, play a random upgraded Lizard card."
+  },
+  "${modID}:LizardDab": {
+    "NAME": "Lizard Dab",
+    "DESCRIPTION": "If X is 1 or more, gain !B! Block X times. NL If X is 2 or more, draw X cards. NL If X is 3 or more, deal !D! damage to a random enemy X times."
+  },
+  "${modID}:LizardBite": {
+    "NAME": "Lizard Bite",
+    "DESCRIPTION": "Deal !D! damage !M! times."
+  },
+  "${modID}:MemoriesOfViolence": {
+    "NAME": "Memories Of Violence",
+    "DESCRIPTION": "You may play the top card of your discard pile. If you do, Exhaust it."
+  },
+  "${modID}:EquipClubAndShield": {
+    "NAME": "Equip Club & Shield",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage and gain !M! Block. NL Equip the ${modID}:Club_and_Shield."
+  },
+  "${modID}:EquipSword": {
+    "NAME": "Equip Sword",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage. NL Equip the ${modID}:Sword."
+  },
+  "${modID}:EquipCleaver": {
+    "NAME": "Equip Cleaver",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage, then Exhaust a card in your hand. NL Equip the ${modID}:Cleaver."
+  },
+  "${modID}:EquipBroadsword": {
+    "NAME": "Equip Broadsword",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage. NL Equip the ${modID}:Broadsword."
+  },
+  "${modID}:EquipShiv": {
+    "NAME": "Equip Shiv",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage. NL Equip the ${modID}:Shiv_Weapon."
+  },
+  "${modID}:PrepareForBattle": {
+    "NAME": "Prepare For Battle",
+    "DESCRIPTION": "Apply !M! Weak. NL Next turn, gain !B! Block."
+  },
+  "${modID}:Mlep": {
+    "NAME": "Mlep",
+    "DESCRIPTION": "Gain !B! Block. NL If you swapped weapons this turn, gain !M! more."
+  },
+  "${modID}:Plem": {
+    "NAME": "Plem",
+    "DESCRIPTION": "Gain !B! Block. NL Play a random Attack in your hand for free, at a random target."
+  },
+  "${modID}:Manner": {
+    "NAME": "Manner",
+    "DESCRIPTION": "Gain !B! Block. NL If the last card played was an Attack, draw 1 card."
+  },
+  "${modID}:SeizeOpening": {
+    "NAME": "Seize Opening",
+    "DESCRIPTION": "Deal !D! damage. NL If the enemy is not intending to attack, apply !M! Vulnerable."
+  },
+  "${modID}:Train": {
+    "NAME": "Train",
+    "DESCRIPTION": "Gain X Strength.",
+    "UPGRADE_DESCRIPTION": "Gain X+1 Strength."
+  },
+  "${modID}:AssertWeakness": {
+    "NAME": "Assert Weakness",
+    "DESCRIPTION": "Deal !D! damage. NL If the last card played was an Attack, apply !M! Weak."
+  },
+  "${modID}:DonArmour": {
+    "NAME": "Don Armour",
+    "DESCRIPTION": "Gain !B! Block. NL Gain !M! Thorns."
+  },
+  "${modID}:BareKnuckles": {
+    "NAME": "Bare Knuckles",
+    "DESCRIPTION": "Deal !D! damage. NL If you are unarmed, deal !M! more and draw 1 card."
+  },
+  "${modID}:DrawAttacks": {
+    "NAME": "Draw Attacks",
+    "DESCRIPTION": "Draw 1 card for each Attack played this turn.",
+    "UPGRADE_DESCRIPTION": "Draw 1 card for each Attack played this turn, plus !M!."
+  },
+  "${modID}:KickUpSand": {
+    "NAME": "Kick Up Sand",
+    "DESCRIPTION": "Apply !M! Weak. NL Exhaust."
+  },
+  "${modID}:MeteorHammer": {
+    "NAME": "Meteor Hammer",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage and draw !M! card. NL Equip the ${modID}:Meteor_Hammer."
+  },
+  "${modID}:GlassCannon": {
+    "NAME": "Glass Cannon",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage. NL If this kills, equip the ${modID}:Glass_Cannon. Otherwise, ${modID}:Drop your weapon. NL Exhaust."
+  },
+  "${modID}:Bolas": {
+    "NAME": "Bolas",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage and apply !M! Weak. NL Equip the ${modID}:Bolas."
+  },
+  "${modID}:TrainingGloves": {
+    "NAME": "Training Gloves",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage and gain !M! Strength. NL Equip the ${modID}:Training_Gloves."
+  },
+  "${modID}:HookClaws": {
+    "NAME": "Hook Claws",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage and apply !M! ${modID}:Bleed. NL Equip the ${modID}:Hook_Claws."
+  },
+  "${modID}:Warhammer": {
+    "NAME": "Warhammer",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage. NL Equip the ${modID}:Warhammer."
+  },
+  "${modID}:Chains": {
+    "NAME": "Chains",
+    "DESCRIPTION": "${modID}:Weapon_Strike for !D! damage !M! times. NL Equip the ${modID}:Chains."
+  },
+  "${modID}:Riposte": {
+    "NAME": "Riposte",
+    "DESCRIPTION": "Gain !B! Block. NL Gain !M! Thorns."
+  },
+  "${modID}:Ambidextrous": {
+    "NAME": "Ambidextrous",
+    "DESCRIPTION": "Whenever you swap weapons, gain !M! Strength."
+  },
+  "${modID}:ForWrathForRuin": {
+    "NAME": "For Wrath, For Ruin",
+    "DESCRIPTION": "${modID}:Weapon_Strike ALL enemies !M! times for !D! damage. NL ${modID}:Drop your weapon."
+  },
+  "${modID}:ACookingSkill": {
+    "NAME": "A Cooking Skill",
+    "DESCRIPTION": "Exhaust 2 cards in your hand. NL Heal !M! HP."
+  },
+  "${modID}:Advantage": {
+    "NAME": "Advantage",
+    "DESCRIPTION": "Your attacks deal 50% more damage to enemies with Weak."
+  },
+  "${modID}:WeaponLoading": {
+    "NAME": "Weapon Loading",
+    "DESCRIPTION": "At the start of your turn, equip a random weapon."
+  },
+  "${modID}:ProtectiveSwap": {
+    "NAME": "Protective Swap",
+    "DESCRIPTION": "Whenever you swap weapons, gain !M! Block."
+  },
+  "${modID}:Proficiency": {
+    "NAME": "Proficiency",
+    "DESCRIPTION": "Upgrade every starting Strike in your hand, draw pile and discard pile for the rest of combat."
+  },
+  "${modID}:GiftFromTheCrowd": {
+    "NAME": "Gift From The Crowd",
+    "DESCRIPTION": "Choose an Equip card in your draw pile and equip its weapon.",
+    "EXTENDED_DESCRIPTION": ["Choose an Equip card."]
+  },
+  "${modID}:Mercy": {
+    "NAME": "Mercy",
+    "DESCRIPTION": "Gain !M! Strength and !M! Dexterity. NL Double this if the enemy is below half its Max HP. NL Exhaust."
+  },
+  "${modID}:Condemn": {
+    "NAME": "Condemn",
+    "DESCRIPTION": "Deal !D! damage. NL Double this if the enemy is below half its Max HP."
+  },
+  "${modID}:Showboat": {
+    "NAME": "Showboat",
+    "DESCRIPTION": "Gain 2 Frail. NL Gain !M! Strength."
+  },
+  "${modID}:RoseToTheCrowd": {
+    "NAME": "Rose To The Crowd",
+    "DESCRIPTION": "If you have less than 10 Block, draw !M! cards. NL Gain !B! Block."
+  },
+  "${modID}:Taunt": {
+    "NAME": "Taunt",
+    "DESCRIPTION": "If the enemy is not intending to attack, it attacks you for !M! damage this turn instead. NL Exhaust."
+  },
+  "${modID}:GrappleTheTiger": {
+    "NAME": "Grapple The Tiger",
+    "DESCRIPTION": "Deal !D! damage. NL The enemy loses !M! Strength this turn."
+  },
+  "${modID}:SlayTheBeast": {
+    "NAME": "Slay The Beast",
+    "DESCRIPTION": "Deal !D! damage. NL If its Max HP is higher than yours, do this twice."
+  },
+  "${modID}:ProveDominance": {
+    "NAME": "Prove Dominance",
+    "DESCRIPTION": "Gain [E] . NL ${modID}:Drop your weapon. NL Gain !M! Strength."
+  },
+  "${modID}:Counterhit": {
+    "NAME": "Counterhit",
+    "DESCRIPTION": "Whenever an attack makes you lose HP, ${modID}:Weapon_Strike the attacker for !D! damage."
+  },
+  "${modID}:Helmet": {
+    "NAME": "Helmet",
+    "DESCRIPTION": "Whenever you play a card that costs 2 or more, gain !M! Block."
+  },
+  "${modID}:Punch": {
+    "NAME": "Punch",
+    "DESCRIPTION": "Deal !D! damage. NL Draw 1 card. NL If you are unarmed, do this twice."
+  },
+  "${modID}:Boast": {
+    "NAME": "Boast",
+    "DESCRIPTION": "ALL enemies gain 1 Strength. NL Apply !M! Weak to ALL enemies. NL Exhaust."
+  },
+  "${modID}:FleetFootwork": {
+    "NAME": "Fleet Footwork",
+    "DESCRIPTION": "While you are unarmed, you have !M! more Dexterity."
+  },
+  "${modID}:SpikeTrap": {
+    "NAME": "Spike Trap",
+    "DESCRIPTION": "Apply 2 Weak. NL Apply !M! ${modID}:Trap."
+  },
+  "${modID}:Banner": {
+    "NAME": "Banner",
+    "DESCRIPTION": "Next turn, gain !M! temporary Strength."
+  },
+  "${modID}:Hew": {
+    "NAME": "Hew",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Your next Attack costs !M! less."
+  },
+  "${modID}:Parry": {
+    "NAME": "Parry",
+    "DESCRIPTION": "Every 3rd Attack you play each turn, gain !M! Block."
+  },
+  "${modID}:LightFooted": {
+    "NAME": "Light Footed",
+    "DESCRIPTION": "At the start of your turn, if you swapped weapons last turn, draw !M! cards."
+  },
+  "${modID}:DualWieldForm": {
+    "NAME": "Dual Wield Form",
+    "DESCRIPTION": "You can hold two weapons. Equipping a third replaces the oldest. NL ${modID}:Weapon_Strikes hit once with each hand; an empty hand punches."
+  },
+  "${modID}:WeaponVersatility": {
+    "NAME": "Weapon Versatility",
+    "DESCRIPTION": "Whenever you deal attack damage, ${modID}:Weapon_Strike that enemy for each hit."
+  },
+  "${modID}:BrazenBull": {
+    "NAME": "Brazen Bull",
+    "DESCRIPTION": "Stun an enemy. NL Add !M! Burns into your hand. NL Exhaust."
+  },
+  "${modID}:Maul": {
+    "NAME": "Maul",
+    "DESCRIPTION": "Deal !D! damage twice. NL Increase the damage of ALL Maul cards by !M! this combat."
+  },
+  "${modID}:ToTheWinner": {
+    "NAME": "To The Winner",
+    "DESCRIPTION": "At the end of combat, gain !M! Gold."
+  },
+  "${modID}:FeatOfStrength": {
+    "NAME": "Feat Of Strength",
+    "DESCRIPTION": "Deal !D! damage. NL Exhaust every Attack that ${modID}:Weapon_Strikes in your hand, draw pile and discard pile."
+  },
+  "${modID}:AllIn": {
+    "NAME": "All In",
+    "DESCRIPTION": "At the start of your turn, add a Strike with Retain and Exhaust to your hand. It costs 0 that turn.",
+    "UPGRADE_DESCRIPTION": "At the start of your turn, add an upgraded Strike with Retain and Exhaust to your hand. It costs 0 that turn."
+  },
+  "${modID}:HerculeanTask": {
+    "NAME": "Herculean Task",
+    "DESCRIPTION": "Add the energy spent to this card's counter (!M!). At 12, it becomes Freedom in your hand.",
+    "UPGRADE_DESCRIPTION": "Add the energy spent +1 to this card's counter (!M!). At 12, it becomes Freedom in your hand."
+  },
+  "${modID}:Freedom": {
+    "NAME": "Freedom",
+    "DESCRIPTION": "For the rest of combat, all cards are free. X cards use all your energy without spending it."
+  },
+  "${modID}:AllInStrike": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Retain. NL ${modID}:Weapon_Strike for !D! damage. NL Exhaust."
+  },
+  "${modID}:ScrapDagger": {
+    "NAME": "Scrap Dagger",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "${modID}:ScrapBuckler": {
+    "NAME": "Scrap Buckler",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "${modID}:ShinyScrap": {
+    "NAME": "Shiny Scrap",
+    "DESCRIPTION": "Draw !M! card.",
+    "UPGRADE_DESCRIPTION": "Draw !M! cards."
+  },
+  "${modID}:Bolt": {
+    "NAME": "Bolt",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies."
+  },
+  "${modID}:FoulScrap": {
+    "NAME": "Foul Scrap",
+    "DESCRIPTION": "Apply !M! Weak. NL Apply !M! Vulnerable."
+  },
+  "${modID}:Retrofitting": {
+    "NAME": "Retrofitting",
+    "DESCRIPTION": "Gain !M! Dexterity. NL Gain !M! Strength."
+  },
+  "${modID}:Alot": {
+    "NAME": "Alot",
+    "DESCRIPTION": "Deal !D! damage to a random enemy !M! times."
+  },
+  "${modID}:Bomb": {
+    "NAME": "Bomb",
+    "DESCRIPTION": "At the end of 3 turns, deal !M! damage to ALL enemies."
+  },
+  "${modID}:RegrowingArmour": {
+    "NAME": "Regrowing Armour",
+    "DESCRIPTION": "Gain !M! Metallicize."
+  },
+  "${modID}:Beam": {
+    "NAME": "Beam",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Apply !M! Weak and !M! Vulnerable to ALL enemies."
+  },
+  "${modID}:Pleam": {
+    "NAME": "Pleam",
+    "DESCRIPTION": "Gain !B! Block. NL Gain !M! Thorns."
+  },
+  "${modID}:Grond": {
+    "NAME": "Grond",
+    "DESCRIPTION": "Gain !M! Artifact."
+  },
+  "${modID}:MechaForm": {
+    "NAME": "Mecha Form",
+    "DESCRIPTION": "Multiply the Block you gain from cards and your attack damage by !M!. NL At the start of your turn, draw until you have 10 cards."
+  },
+  "${modID}:ExpertTinkering": {
+    "NAME": "Expert Tinkering",
+    "DESCRIPTION": "Cards crafted from ${modID}:Scrap are 50% more effective."
+  },
+  "${modID}:BetterMerchandise": {
+    "NAME": "Better Merchandise",
+    "DESCRIPTION": "Cards you craft at the Tinkering Tools arrive upgraded."
   }
 }
-

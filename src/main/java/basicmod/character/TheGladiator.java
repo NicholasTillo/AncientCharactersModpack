@@ -4,12 +4,13 @@ import basemod.BaseMod;
 import basemod.abstracts.CustomEnergyOrb;
 import basemod.abstracts.CustomPlayer;
 import basemod.animations.AbstractAnimation;
-import basicmod.cards.gladiator.basic.EquipShieldAndMace;
+import basicmod.cards.gladiator.basic.EquipClubAndShield;
 import basicmod.cards.gladiator.basic.EquipWarpick;
 import basicmod.cards.gladiator.basic.GladiatorDefend;
 import basicmod.cards.gladiator.basic.GladiatorStrike;
 import basicmod.cards.gladiator.Weapon;
-import basicmod.relics.SmolderingWick;
+import basicmod.powers.WeaponPower;
+import basicmod.relics.Arsenal;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.g2d.BitmapFont;
 import com.badlogic.gdx.math.MathUtils;
@@ -38,7 +39,6 @@ public class TheGladiator extends CustomPlayer {
     public static final int STARTING_GOLD = 99;
     public static final int CARD_DRAW = 5;
     public static final int ORB_SLOTS = 0;
-    public Weapon cur_weapon = Weapon.SWORD;
 
     //Strings
     private static final String ID = makeID("TheGladiator"); //This should match whatever you have in the CharacterStrings.json file
@@ -49,7 +49,7 @@ public class TheGladiator extends CustomPlayer {
     public static class Meta {
         //These are used to identify your character, as well as your character's card color.
         //Library color is basically the same as card color, but you need both because that's how the game was made.
-        @SpireEnum
+        @SpireEnum(name = "THE_GLADIATOR")
         public static PlayerClass YOUR_CHARACTER;
         @SpireEnum(name = "CHARACTER_BLOOD_COLOR") // These two MUST match. Change it to something unique for your character.
         public static AbstractCard.CardColor CARD_COLOR;
@@ -155,12 +155,12 @@ public class TheGladiator extends CustomPlayer {
         retVal.add(GladiatorStrike.ID);
         retVal.add(GladiatorStrike.ID);
         retVal.add(GladiatorStrike.ID);
-        retVal.add(GladiatorDefend.ID);
+        retVal.add(GladiatorStrike.ID);
         retVal.add(GladiatorDefend.ID);
         retVal.add(GladiatorDefend.ID);
         retVal.add(GladiatorDefend.ID);
         retVal.add(EquipWarpick.ID);
-        retVal.add(EquipShieldAndMace.ID);
+        retVal.add(EquipClubAndShield.ID);
 
         return retVal;
     }
@@ -169,7 +169,7 @@ public class TheGladiator extends CustomPlayer {
     public ArrayList<String> getStartingRelics() {
         ArrayList<String> retVal = new ArrayList<>();
         //IDs of starting relics. You can have multiple, but one is recommended.
-        retVal.add(SmolderingWick.ID);
+        retVal.add(Arsenal.ID);
 
         return retVal;
     }
@@ -273,7 +273,8 @@ public class TheGladiator extends CustomPlayer {
     @Override
     public void preBattlePrep() {
         super.preBattlePrep();
-        cur_weapon = Weapon.SWORD; // every combat starts with the sword
+        //Every combat starts with the Sword. Added directly: preBattlePrep has just cleared powers and nothing is queued yet.
+        powers.add(new WeaponPower(this, Weapon.SWORD));
     }
 
     @Override

@@ -9,5 +9,27 @@
       "PLACEHOLDER",
       "PLACEHOLDER"
     ]
+  },
+  "${modID}:TheGladiator": {
+    "NAMES": [
+      "The Gladiator",
+      "the Gladiator"
+    ],
+    "TEXT": [
+      "PLACEHOLDER",
+      "PLACEHOLDER",
+      "PLACEHOLDER"
+    ]
+  },
+  "${modID}:TheHoarder": {
+    "NAMES": [
+      "The Hoarder",
+      "the Hoarder"
+    ],
+    "TEXT": [
+      "PLACEHOLDER",
+      "PLACEHOLDER",
+      "PLACEHOLDER"
+    ]
   }
 }

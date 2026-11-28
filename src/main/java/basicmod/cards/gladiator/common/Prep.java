@@ -20,6 +20,7 @@ public class Prep extends BaseCard {
 
     public Prep() {
         super(ID, info);
+        setCostUpgrade(0);
     }
 
     @Override

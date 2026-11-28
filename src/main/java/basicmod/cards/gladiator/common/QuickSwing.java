@@ -1,15 +1,13 @@
 package basicmod.cards.gladiator.common;
 
-import basicmod.actions.Gladiator.WeaponSwing;
-import basicmod.cards.BaseCard;
-import basicmod.cards.gladiator.Weapon;
+import basicmod.cards.gladiator.WeaponStrikeCard;
 import basicmod.character.TheGladiator;
 import basicmod.util.CardStats;
 import com.megacrit.cardcrawl.actions.common.GainBlockAction;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 
-public class QuickSwing extends BaseCard {
+public class QuickSwing extends WeaponStrikeCard {
     public static final String ID = makeID(QuickSwing.class.getSimpleName());
     private static final CardStats info = new CardStats(
             TheGladiator.Meta.CARD_COLOR,
@@ -26,7 +24,7 @@ public class QuickSwing extends BaseCard {
 
     @Override
     public void use(AbstractPlayer p, AbstractMonster m) {
-        addToBot(new WeaponSwing(p, m, Weapon.current(p), upgraded));
+        weaponStrike(m);
         addToBot(new GainBlockAction(p, p, block));
     }
 }
