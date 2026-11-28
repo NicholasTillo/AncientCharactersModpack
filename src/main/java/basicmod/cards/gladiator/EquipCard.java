@@ -5,6 +5,9 @@ import basicmod.util.CardStats;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 
+import java.util.Collections;
+import java.util.List;
+
 //Equip a weapon, then Weapon Strike with it. The card shows that weapon's values whatever is equipped now:
 //!D! is its damage, !M! its effect amount (Vulnerable, Block, ...).
 public abstract class EquipCard extends WeaponStrikeCard {
@@ -22,6 +25,11 @@ public abstract class EquipCard extends WeaponStrikeCard {
     @Override
     protected Weapon shownWeapon() {
         return equips;
+    }
+
+    @Override
+    protected List<Weapon> tooltipWeapons() {
+        return Collections.singletonList(equips);
     }
 
     @Override

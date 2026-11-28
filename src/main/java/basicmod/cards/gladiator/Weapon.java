@@ -13,7 +13,9 @@ import com.megacrit.cardcrawl.actions.common.ExhaustAction;
 import com.megacrit.cardcrawl.actions.common.GainBlockAction;
 import com.megacrit.cardcrawl.cards.DamageInfo;
 import com.megacrit.cardcrawl.core.AbstractCreature;
+import com.megacrit.cardcrawl.core.CardCrawlGame;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+import com.megacrit.cardcrawl.localization.UIStrings;
 import com.megacrit.cardcrawl.powers.AbstractPower;
 import com.megacrit.cardcrawl.powers.DexterityPower;
 import com.megacrit.cardcrawl.powers.FrailPower;
@@ -23,6 +25,8 @@ import com.megacrit.cardcrawl.powers.WeakPower;
 
 import java.util.ArrayList;
 import java.util.List;
+
+import static basicmod.BasicMod.makeID;
 
 //The weapons a Weapon Strike can use. The equipped one is held by WeaponPower; no WeaponPower means unarmed (NONE).
 //Each weapon has a strike value and an upgraded strike value (used by upgraded Weapon Strike cards),
@@ -149,6 +153,22 @@ public enum Weapon {
         this.upgDamage = upgDamage;
         this.magic = magic;
         this.upgMagic = upgMagic;
+    }
+
+    //Name and tooltip line from UIStrings "Weapons" (e.g. CLUB_AND_SHIELD -> "Club & Shield", "Deal {D} damage. NL Gain {M} Block.").
+    //Read when needed: localization loads after this enum may first be touched.
+    private static UIStrings weaponStrings() {
+        return CardCrawlGame.languagePack.getUIString(makeID("Weapons"));
+    }
+
+    public String displayName() {
+        return weaponStrings().TEXT_DICT.get(name());
+    }
+
+    public String describe(int damage, int magic) {
+        return weaponStrings().TEXT_DICT.get(name() + "_DESC")
+                .replace("{D}", Integer.toString(damage))
+                .replace("{M}", Integer.toString(magic));
     }
 
     public int damage(boolean upgraded) {

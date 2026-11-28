@@ -2,10 +2,15 @@ package basicmod.cards.gladiator;
 
 import basicmod.actions.Gladiator.WeaponSwing;
 import basicmod.cards.BaseCard;
+import basemod.helpers.TooltipInfo;
 import basicmod.util.CardStats;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import com.megacrit.cardcrawl.rooms.AbstractRoom;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
 //A card that Weapon Strikes. Its !D! is the equipped weapon's damage, so the number on the card
 //follows the weapon and includes Strength, Vulnerable etc. like any attack (same trick as Perfected Strike).
@@ -56,6 +61,23 @@ public abstract class WeaponStrikeCard extends BaseCard {
     public void calculateCardDamage(AbstractMonster m) {
         baseDamage = weaponDamage(weapon(), upgraded);
         super.calculateCardDamage(m);
+    }
+
+    //The weapons shown in this card's tooltip: what a Weapon Strike would hit with right now
+    //(both hands with Dual Wield Form). Outside combat, the Sword. Equip cards show the weapon they equip.
+    protected List<Weapon> tooltipWeapons() {
+        return inCombat() ? Weapon.striking(AbstractDungeon.player) : Collections.singletonList(Weapon.SWORD);
+    }
+
+    //One extra tooltip per weapon, e.g. "Club & Shield: Deal 3 damage. Gain 3 Block." Upgraded cards show upgraded values.
+    @Override
+    public List<TooltipInfo> getCustomTooltips() {
+        List<TooltipInfo> tips = new ArrayList<>();
+        List<TooltipInfo> base = super.getCustomTooltips();
+        if (base != null) tips.addAll(base);
+        for (Weapon w : tooltipWeapons())
+            tips.add(new TooltipInfo(w.displayName(), w.describe(weaponDamage(w, upgraded), w.magic(upgraded))));
+        return tips;
     }
 
     //Queue one Weapon Strike. A null target hits a random enemy.

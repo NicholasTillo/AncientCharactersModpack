@@ -126,7 +126,7 @@
     "NAMES": [
       "scrap"
     ],
-    "DESCRIPTION": "Scrap can be spent at the Tinkering Tools."
+    "DESCRIPTION": "Can be spent at the Tinkering Tools."
   },
   {
     "PROPER_NAME": "Mill",
@@ -134,7 +134,7 @@
       "mill",
       "milled"
     ],
-    "DESCRIPTION": "Put the top card(s) of your draw pile into your discard pile."
+    "DESCRIPTION": "Put cards from the top of your draw pile into your discard pile."
   },
   {
     "PROPER_NAME": "Weapon Strike",
@@ -144,123 +144,34 @@
       "weapon strikes",
       "weapon_strikes"
     ],
-    "DESCRIPTION": "Strike with your equipped weapon, using its damage and effect. An upgraded card uses the weapon's upgraded values. Unarmed, it deals 2 damage (3 if upgraded). With Dual Wield Form, it hits once with each hand."
-  },
-  {
-    "PROPER_NAME": "Sword",
-    "NAMES": [
-      "sword"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 6 damage (9 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Warpick",
-    "NAMES": [
-      "warpick"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 6 damage and apply 1 Vulnerable (8 and 2 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Club & Shield",
-    "NAMES": [
-      "club & shield",
-      "club_and_shield"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 3 damage and gain 3 Block (4 and 4 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Cleaver",
-    "NAMES": [
-      "cleaver"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 8 damage, then Exhaust a card in your hand (11 damage if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Broadsword",
-    "NAMES": [
-      "broadsword"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 14 damage (18 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Shiv Weapon",
-    "NAMES": [
-      "shiv_weapon"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 4 damage (6 if upgraded)."
+    "DESCRIPTION": "Strike with your equipped weapon."
   },
   {
     "PROPER_NAME": "Drop",
     "NAMES": [
       "drop"
     ],
-    "DESCRIPTION": "Unequip your weapon. You are unarmed until you equip another."
-  },
-  {
-    "PROPER_NAME": "Meteor Hammer",
-    "NAMES": [
-      "meteor hammer",
-      "meteor_hammer"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 4 damage and draw 1 card (6 and 1 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Glass Cannon",
-    "NAMES": [
-      "glass cannon",
-      "glass_cannon"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 20 damage (26 if upgraded). If the hit does not kill, the Glass Cannon breaks and you are unarmed."
-  },
-  {
-    "PROPER_NAME": "Bolas",
-    "NAMES": [
-      "bolas"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 4 damage and apply 2 Weak (6 and 3 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Training Gloves",
-    "NAMES": [
-      "training gloves",
-      "training_gloves"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 4 damage and gain 1 Strength (6 and 1 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Hook Claws",
-    "NAMES": [
-      "hook claws",
-      "hook_claws"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 4 damage and apply 1 Bleed (6 and 1 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Warhammer",
-    "NAMES": [
-      "warhammer"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 12 damage (16 if upgraded)."
-  },
-  {
-    "PROPER_NAME": "Chains",
-    "NAMES": [
-      "chains"
-    ],
-    "DESCRIPTION": "Weapon Strikes deal 5 damage twice (7 twice if upgraded)."
+    "DESCRIPTION": "Unequip your weapon."
   },
   {
     "PROPER_NAME": "Bleed",
     "NAMES": [
       "bleed"
     ],
-    "DESCRIPTION": "At the start of its turn, loses HP equal to its Bleed. Bleed does not go down."
+    "DESCRIPTION": "At the start of its turn, loses HP equal to its Bleed. Bleed does not decrease."
   },
   {
     "PROPER_NAME": "Trap",
     "NAMES": [
       "trap"
     ],
-    "DESCRIPTION": "The next time this enemy attacks, it takes this much damage, even if the attack is blocked."
+    "DESCRIPTION": "The next time this enemy attacks, it takes this much damage."
+  },
+  {
+    "PROPER_NAME": "Scrapweak",
+    "NAMES": [
+      "scrapweak"
+    ],
+    "DESCRIPTION": "Whenever you draw a Scrap, takes damage equal to its Scrapweak."
   }
 ]
